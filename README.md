@@ -1,4 +1,6 @@
 # 💫 About Me:
+**Electrical Head at Mind Cloud**
+
 🔭 I’m currently working on<br>Architecting end-to-end machine learning pipelines and engineering scalable, production-oriented intelligent systems for real-world analytical and operational workflows.<br><br>🌱 I’m currently learning<br>Advanced machine learning applications, deep learning architectures, computational algorithms, and modern data engineering systems.<br><br>👯 I’m looking to collaborate on<br>Applied AI and data science initiatives, intelligent full-stack platforms, and projects bridging predictive modeling with robust software delivery.<br><br>💬 Ask me about<br>Data Science & Machine Learning pipelines, foundational programming & software design, cross-platform mobile development with Flutter, and embedded hardware integration.<br><br>⚡ Fun fact<br>An engineer who moves seamlessly from mathematical modeling and code architecture to circuit board design and autonomous hardware systems.
 
 
